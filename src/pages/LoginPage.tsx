@@ -107,17 +107,17 @@ const LoginPage = () => {
           <CardContent>
             {/* Error Alert */}
             {error && (
-              <Alert className="mb-4 border-red-200 bg-red-50">
-                <AlertCircle className="h-4 w-4 text-red-600" />
-                <AlertDescription className="text-red-800">{error}</AlertDescription>
+              <Alert className="mb-4 border-destructive/30 bg-destructive/10">
+                <AlertCircle className="h-4 w-4 text-destructive" />
+                <AlertDescription className="text-destructive">{error}</AlertDescription>
               </Alert>
             )}
 
             {/* Test Credentials Info */}
             {showTestCredentials && !isRegister && (
-              <Alert className="mb-4 border-blue-200 bg-blue-50">
-                <CheckCircle className="h-4 w-4 text-blue-600" />
-                <AlertDescription className="text-blue-800">
+              <Alert className="mb-4 border-primary/30 bg-primary/10">
+                <CheckCircle className="h-4 w-4 text-primary" />
+                <AlertDescription className="text-primary">
                   <div className="flex justify-between items-start">
                     <span>Use test credentials to login</span>
                     <button
@@ -145,14 +145,14 @@ const LoginPage = () => {
 
             {/* Test Credentials Buttons */}
             {showTestCredentials && !isRegister && (
-              <div className="mb-4 p-3 bg-gray-50 rounded-md border border-gray-200">
-                <p className="text-xs font-semibold text-gray-600 mb-2">Quick Login:</p>
+              <div className="mb-4 p-3 bg-card rounded-md border border-border">
+                <p className="text-xs font-semibold text-muted-foreground mb-2">Quick Login:</p>
                 <div className="grid grid-cols-2 gap-2">
                   {roles.map((role) => (
                     <button
                       key={role}
                       type="button"
-                      className="text-xs py-1.5 px-2 bg-white border border-gray-300 rounded hover:bg-gray-100 transition"
+                      className="text-xs py-1.5 px-2 bg-background border border-border rounded hover:bg-muted transition"
                       onClick={() => fillTestCredentials(role)}
                     >
                       {role}

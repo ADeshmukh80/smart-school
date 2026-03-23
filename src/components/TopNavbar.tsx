@@ -14,6 +14,7 @@ import { Badge } from "@/components/ui/badge";
 import { useNavigate } from "react-router-dom";
 import { useToast } from "@/hooks/use-toast";
 import { getUser } from "@/lib/api";
+import { ThemeToggle } from "@/components/ThemeToggle";
 
 interface TopNavbarProps {
   onMenuClick?: () => void;
@@ -71,6 +72,9 @@ const TopNavbar = ({ onMenuClick, role = "Admin" }: TopNavbarProps) => {
         <Button variant="ghost" size="icon" className="md:hidden h-8 w-8">
           <Search className="h-4 w-4" />
         </Button>
+
+        {/* Theme Toggle */}
+        <ThemeToggle />
 
         {/* Notifications Dropdown */}
         <DropdownMenu>

@@ -165,6 +165,114 @@ const ParentDashboard = () => {
             </CardContent>
           </Card>
         </div>
+
+        {/* Quiz Section */}
+        <div className="mt-8">
+          <h2 className="text-2xl font-bold text-foreground mb-4">
+            Student Quiz Performance
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {/* Quiz Card 1 */}
+            <div className="bg-card rounded-lg border border-border shadow-md p-6 hover:shadow-lg transition-shadow">
+              <div className="space-y-3">
+                <div>
+                  <p className="text-sm text-muted-foreground">Quiz Title</p>
+                  <p className="text-foreground font-medium">Mathematics Chapter 5</p>
+                </div>
+                <div>
+                  <p className="text-sm text-muted-foreground">Subject</p>
+                  <p className="text-foreground font-medium">Mathematics</p>
+                </div>
+                <div>
+                  <p className="text-sm text-muted-foreground">Score</p>
+                  <p className="text-lg font-bold text-success">85/100</p>
+                </div>
+                <div>
+                  <p className="text-sm text-muted-foreground">Grade</p>
+                  <p className="text-lg font-bold text-success">A</p>
+                </div>
+                <button className="w-full bg-primary text-primary-foreground py-2 rounded-lg hover:bg-primary/90 transition-colors mt-4 font-medium">
+                  View Details
+                </button>
+              </div>
+            </div>
+
+            {/* Quiz Card 2 */}
+            <div className="bg-card rounded-lg border border-border shadow-md p-6 hover:shadow-lg transition-shadow">
+              <div className="space-y-3">
+                <div>
+                  <p className="text-sm text-muted-foreground">Quiz Title</p>
+                  <p className="text-foreground font-medium">Physics Fundamentals</p>
+                </div>
+                <div>
+                  <p className="text-sm text-muted-foreground">Subject</p>
+                  <p className="text-foreground font-medium">Physics</p>
+                </div>
+                <div>
+                  <p className="text-sm text-muted-foreground">Score</p>
+                  <p className="text-lg font-bold text-success">92/100</p>
+                </div>
+                <div>
+                  <p className="text-sm text-muted-foreground">Grade</p>
+                  <p className="text-lg font-bold text-success">A+</p>
+                </div>
+                <button className="w-full bg-primary text-primary-foreground py-2 rounded-lg hover:bg-primary/90 transition-colors mt-4 font-medium">
+                  View Details
+                </button>
+              </div>
+            </div>
+
+            {/* Quiz Card 3 */}
+            <div className="bg-card rounded-lg border border-border shadow-md p-6 hover:shadow-lg transition-shadow">
+              <div className="space-y-3">
+                <div>
+                  <p className="text-sm text-muted-foreground">Quiz Title</p>
+                  <p className="text-foreground font-medium">Chemistry Basics</p>
+                </div>
+                <div>
+                  <p className="text-sm text-muted-foreground">Subject</p>
+                  <p className="text-foreground font-medium">Chemistry</p>
+                </div>
+                <div>
+                  <p className="text-sm text-muted-foreground">Score</p>
+                  <p className="text-lg font-bold text-warning">78/100</p>
+                </div>
+                <div>
+                  <p className="text-sm text-muted-foreground">Grade</p>
+                  <p className="text-lg font-bold text-warning">B</p>
+                </div>
+                <button className="w-full bg-primary text-primary-foreground py-2 rounded-lg hover:bg-primary/90 transition-colors mt-4 font-medium">
+                  View Details
+                </button>
+              </div>
+            </div>
+
+            {/* Quiz Card 4 */}
+            <div className="bg-card rounded-lg border border-border shadow-md p-6 hover:shadow-lg transition-shadow">
+              <div className="space-y-3">
+                <div>
+                  <p className="text-sm text-muted-foreground">Quiz Title</p>
+                  <p className="text-foreground font-medium">Biology Essentials</p>
+                </div>
+                <div>
+                  <p className="text-sm text-muted-foreground">Subject</p>
+                  <p className="text-foreground font-medium">Biology</p>
+                </div>
+                <div>
+                  <p className="text-sm text-muted-foreground">Score</p>
+                  <p className="text-lg font-bold text-success">88/100</p>
+                </div>
+                <div>
+                  <p className="text-sm text-muted-foreground">Grade</p>
+                  <p className="text-lg font-bold text-success">A</p>
+                </div>
+                <button className="w-full bg-primary text-primary-foreground py-2 rounded-lg hover:bg-primary/90 transition-colors mt-4 font-medium">
+                  View Details
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </DashboardLayout>
   );
